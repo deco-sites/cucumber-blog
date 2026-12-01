@@ -2,6 +2,7 @@
   "imports": {
     "deco/": "https://cdn.jsdelivr.net/gh/deco-cx/deco@1.120.6/",
     "apps/": "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.114.13/",
+    "https://cdn.jsdelivr.net/gh/deco-cx/apps@0.114.13/website/loaders/secretString.ts": "./security/disableSecretString.ts",
     "$fresh/": "https://deno.land/x/fresh@1.7.3/",
     "@cliffy/prompt": "jsr:@cliffy/prompt@^1.0.0-rc.5",
     "@core/asyncutil": "jsr:@core/asyncutil@^1.0.0",
